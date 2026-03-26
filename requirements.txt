@@ -1,0 +1,17 @@
+# Web Server
+fastapi>=0.115.0
+uvicorn>=0.30.0
+
+# Vector Search & Machine Learning
+faiss-cpu>=1.13.2
+sentence-transformers>=3.3.0
+torch>=2.5.0
+numpy>=1.26.0
+
+# Image Processing
+Pillow>=11.0.0
+
+# Data Handling
+pydantic>=2.10.0
+
+opencv-python
